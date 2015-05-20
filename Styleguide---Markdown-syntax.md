@@ -1,5 +1,5 @@
-No puede haber saltos de más de una línea, la guía no compilará correctamente.
-Ejemplo heading:
+No puede haber saltos de más de una línea, la guía no compilará correctamente.<br>
+Ejemplo heading:<br>
 /*
 Buttons
 
